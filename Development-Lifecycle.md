@@ -21,6 +21,15 @@ Vervolgens heb ik naar het voorbeeld van Justus gekeken hoe ik mijn server.js do
 
 **10-03-2023:**
 
+Vandaag ben ik begonnen met de structuur van mijn pagina. Ik heb gebruik gemaakt van een `forEach` element om een 'kaartje' voor elke smartzone te maken.
+
+```
+<% smartzones.forEach(smartzone => { %>
+            ...
+        <% }) %>
+```
+
+
 
 
 **13-03-2023:**
