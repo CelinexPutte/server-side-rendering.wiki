@@ -5,10 +5,14 @@ Ik kon helaas niet aanwezig zijn bij de briefing. Ik heb aan een studiegenoot di
 
 **16-03-2023:**
 
-De opdrachtgever is langsgekomen omdat er toch nog een aantal onduidelijkheden waren. Van tevoren heb ik vragen bedacht en opgeschreven.
+De opdrachtgever is langsgekomen omdat er toch nog een aantal onduidelijkheden waren. Van tevoren heb ik vragen bedacht en opgeschreven. 
 
-(vervolg)
+* Waar verwijzen de andere opties in de navigatie heen?
+* Waar verwijzen de 'book now' en 'book later' knoppen heen?
+* Waar vind je meer informatie over een smartzone?
+* Hoe worden de favorieten weergeven?
 
+Tijdens het overleg heb ik alle vragen kunnen stellen en de antwoorden opgeschreven in een documentje. Verder heeft de opdrachtgever ook nog wat uitgelegd over hoe hij de kaart voor zich ziet en hoe de zoekfunctie zou moeten werken. Het is nu duidelijk voor mij wat er moet gebeuren.
 
 # Ontwerpen
 **10-03-2023:**
@@ -16,7 +20,6 @@ De opdrachtgever is langsgekomen omdat er toch nog een aantal onduidelijkheden w
 We hadden al een ontwerp gekregen van de opdrachtgever. Het doel was dus om deze na te maken. Hierdoor heb ik niet veel gedaan in de ontwerpfase. Wel heb ik een breakdownschets gemaakt:
 
 <img src="https://user-images.githubusercontent.com/112859814/225001747-26798697-ac8b-41da-a2f3-dcd8ca982fab.jpg" alt="" height=400px>
-
 
 # Bouwen
 **08-03-2023:**
@@ -64,15 +67,27 @@ Ik ben begonnen met alvast een paar onderdelen goed te positioneren. Hiervoor he
 
 **13-03-2023:**
 
+(Nog typen)
+
+**15-03-2023:**
+
+(Nog typen)
 
 # Integreren
 **10-03-2023:**
 
 Ik heb mijn repository gelinkt op cyclic. Nu heeft de pagina een live link. Deze staat ook in de 'about' en de 'Readme'.
 
-
 # Testen
 **08-03-2023:**
 
 Tijdens het aanpassen van mijn server.js document, wilde ik testen of de data correct werd opgehaald. Dit deed ik door `console.log()` te gebruiken. Hierbij kreeg ik een foutmelding. Eerst heb ik zelf gekeken of ik het probleem kon vinden en vervolgens heb ik 2 medestudenten gevraagd of zij het wisten. Uiteindelijk ben ik naar Koop gegaan en die heeft mij geholpen en ook uitgelegd wat de fout was.
+
+**16-03-2023:**
+
+Aangezien we volgende sprint verder gaan met dit project, heb ik mij niet heel erg gefocust op het testen. Wel heb ik nog even een lighthousetest gedaan voor de toegankelijkheid. Hier de resultaten:
+
+<img src="https://user-images.githubusercontent.com/112859814/225645315-dc715836-b001-47e3-9406-458e636e11d3.jpg" alt="" height=400px>
+
+De melding komt door de kleur van de tekst 'smartzones'. Deze voldoet niet aan de regels van het kleurcontrast. Ik had al zo'n voorgevoel. Aan de andere kant, zou een screenreader dit voorlezen aangezien het een `<h1>` is. Misschien ga ik de kleur toch nog iets donkerder maken volgende sprint.
 
