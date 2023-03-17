@@ -67,11 +67,15 @@ Ik ben begonnen met alvast een paar onderdelen goed te positioneren. Hiervoor he
 
 **13-03-2023:**
 
-(Nog typen)
+Vandaag heb ik me bezig gehouden met de styling buttons. Om onderscheid te maken tussen de knoppen, heb ik gebruik gemaakt van `button`, `button:first-of-type` en `button:last-of-type`. Ik heb de gradient kleur toegevoegd aan de variabelen. Verder heb ik het logo beter gepositioneerd.
+
+We hebben de iconen die gebruikt worden in het design gekregen. Het zijn svg's. Ik heb de iconen die ik nodig had opgezocht en bij de navigatie toegevoegd. Ik heb ze in de `<a>` gezet, zodat ook het icoon klikbaar is.
 
 **15-03-2023:**
 
-(Nog typen)
+Vandaag heb ik de laatste aanpassingen aan mijn pagina gedaan. Als eerst heb ik de navigatie items gestyled. Nu staan het icoon en de tekst netjes onder elkaar. Ook staan de items netjes verspreid over de balk.
+
+Daarnaast heb ik de header met het logo en de navigatie vastgezet. Zo zijn deze altijd zichtbaar en te bereiken.
 
 # Integreren
 **10-03-2023:**
