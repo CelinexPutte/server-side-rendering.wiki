@@ -1,7 +1,7 @@
 # Analyseren
 **08-03-2023:**
 
-Ik kon helaas niet aanwezig zijn bij de briefing. Ik heb aan een studiegenoot die bij dezelfde opdrachtgever zit gevraagd wat de opdracht is. Vervolgens heb ik alle bijbehorende documenten bekeken en vragen gesteld over wat ik nog niet begreep.
+Ik kon helaas niet aanwezig zijn bij de briefing. Ik heb aan een studiegenoot die bij dezelfde opdrachtgever zit gevraagd wat de opdracht is. Vervolgens heb ik alle bijbehorende documenten bekeken zoals de backlog en het miro bord. Ik heb vragen gesteld over wat ik nog niet begreep.
 
 **16-03-2023:**
 
