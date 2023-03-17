@@ -1,7 +1,11 @@
 # Analyseren
 **08-03-2023:**
 
-Ik kon helaas niet aanwezig zijn bij de briefing. Ik heb aan een studiegenoot die bij dezelfde opdrachtgever zit gevraagd wat de opdracht is. Vervolgens heb ik alle bijbehorende documenten bekeken zoals de backlog en het miro bord. Ik heb vragen gesteld over wat ik nog niet begreep.
+Ik kon helaas niet aanwezig zijn bij de briefing. Ik heb aan een studiegenoot die bij dezelfde opdrachtgever zit gevraagd wat de opdracht is. Vervolgens heb ik alle bijbehorende documenten bekeken zoals de backlog en het [miro bord](https://miro.com/app/board/uXjVPhWkx-E=/). Ik heb vragen gesteld over wat ik nog niet begreep.
+
+Hier het miro bord:
+
+<img src="https://user-images.githubusercontent.com/112859814/225869318-e5c0fc32-2652-40cc-b2bf-530563d9daf8.jpg" alt="">
 
 **16-03-2023:**
 
@@ -11,6 +15,8 @@ De opdrachtgever is langsgekomen omdat er toch nog een aantal onduidelijkheden w
 * Waar verwijzen de 'book now' en 'book later' knoppen heen?
 * Waar vind je meer informatie over een smartzone?
 * Hoe worden de favorieten weergeven?
+
+Dit heb ik uitgewerkt in een [document](https://icthva.sharepoint.com/:w:/r/sites/FDMCI_EDU_CMD_FDND_2223/Gedeelde%20documenten/Opdrachtgever%20Coding%20the%20Curbs/Vragen%20CTC.docx?d=wcf00cd32fee246879bb672962798b2be&csf=1&web=1&e=hqEGVu).
 
 Tijdens het overleg heb ik alle vragen kunnen stellen en de antwoorden opgeschreven in een documentje. Verder heeft de opdrachtgever ook nog wat uitgelegd over hoe hij de kaart voor zich ziet en hoe de zoekfunctie zou moeten werken. Het is nu duidelijk voor mij wat er moet gebeuren.
 
